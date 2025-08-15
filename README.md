@@ -1,3 +1,5 @@
+![PeakCL Banner]([lien_vers_ton_fichier](https://ibb.co/QvXHJNmc))
+
 # 👋 Hi, I'm PeakCL — Web Developer & Designer
 
 🚀 **Freelance Web Developer** based in France (Savoie), working with clients in France, Switzerland, and worldwide.  
